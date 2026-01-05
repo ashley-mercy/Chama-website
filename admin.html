@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Admin Login</h2>
+
+<div id="loginSection">
+  <input type="password" id="adminPassword" placeholder="Enter Admin Password">
+  <br><br>
+  <button onclick="adminLogin()">Login</button>
+  <p id="loginMsg"></p>
+</div>
+
+<div id="dashboard" style="display:none;">
+  <h2>Admin Dashboard</h2>
+  <div id="adminMembers"></div>
+
+  <br>
+  <button onclick="exportToCSV()">Export to Excel</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
